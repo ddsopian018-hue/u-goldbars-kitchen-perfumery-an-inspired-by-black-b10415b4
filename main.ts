@@ -1,12 +1,13 @@
-/* Midnight Roast: gram-weighed 30g batch, 15% load, 4-week dark maceration, 24h patch test. */
+/* Last Train Espresso: complete eight-note pyramid, coffee:vanilla 3:2, 20g batch, 4-week maceration + 7-day cure. */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const entry = `Midnight Roast - inspired-by Black Opium, 30g EDP batch, 15% fragrance load.
-Weigh (0.01g scale): perfumer's alcohol (96% ethanol) 25.5g; coffee absolute, 10% dilution, 1.2g; vanilla oleoresin, 10%, 1.0g; orange blossom absolute, 10%, 0.5g; pear accord (isoamyl acetate 1% + ethyl maltol 1%) 0.4g; patchouli oil 0.3g; white musk (Galaxolide 50%) 0.6g; pink pepper oil 0.2g; benzoin resinoid, 10%, 0.3g. Total exactly 30.0g.
-Method: dissolve benzoin+vanilla in alcohol, stir 2 min; add coffee, patchouli, musk; orange blossom, pear, pink pepper last (bright top notes). Funnel into amber spray bottle, filled to neck.
-Macerate 3-4 weeks dark, 18-22C: shake gently daily week 1, then weekly; coffee-vanilla heart rounds out by week 3. Chill 24h, coffee-filter if hazy.
-Patch test: 1 spray inner elbow, wait 24h; stop if redness/itch. Keep load under 15%, no phototoxic bergamot; avoid broken skin, eyes, pregnancy. Flammable. Original recipe, unaffiliated.
+const entry = `Last Train Espresso — inspired-by Black Opium, 20.00g batch, 15% perfume oils.
+Weigh into an amber bottle on a 0.01g scale: perfumer's alcohol 17.00g; coffee absolute 0.90g; vanilla absolute 0.60g; patchouli oil 0.35g; cedarwood oil 0.30g; jasmine absolute 0.30g; orange-blossom absolute 0.25g; pear accord 0.20g; pink-pepper oil 0.10g. Total 20.00g.
+Coffee outweighs vanilla 3:2, so it stays black and bitter, not a sweet cafe drink; jasmine, orange blossom and pear lift it, while patchouli and cedar hold the dark base.
+Mix: add patchouli, cedar, vanilla, then coffee to the alcohol; swirl 2 minutes. Add jasmine and orange blossom; swirl. Add pear and pink pepper last; cap and roll gently.
+Macerate 4 weeks in the dark at 18-22C, rolling daily in week 1, then weekly. Cure 7 more days, chill 24h, coffee-filter if hazy.
+Patch-test one spray inside the elbow; wait 24-48h, stop if red, itchy or burning. Flammable; keep from eyes, broken skin and children. Original, unaffiliated.
 `;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
